@@ -88,6 +88,18 @@
       "created_at": "2026-12-10T17:30:40.501Z",
       "sender": "ios",
       "is_cancelled": false
+    },
+    {
+      "id": "2ef544cc-1db3-4862-b241-d14ae390845f",
+      "role": "agent",
+      "content": "Comme il s'agit d'un **dépôt privé**, je ne peux pas le voir ni y accéder depuis ce chat, car ce projet est actuellement connecté uniquement à **`Moreal1/first-project`**.\n\nVoici comment ouvrir et travailler sur votre dépôt privé **« entre nous »** :\n\n1. **Connectez le dépôt dans l'application** : créez un nouveau projet (ou changez de projet) dans l'application et sélectionnez votre dépôt GitHub privé **« entre nous »**.\n2. **Si le dépôt n'apparaît pas dans la liste** : allez sur GitHub dans **Settings → Applications → Installed GitHub Apps**, ouvrez les réglages de l'application connectée, et autorisez l'accès à votre dépôt privé (ou à *All repositories*).\n3. **Ouvrez un chat dans ce nouveau projet** : j'aurai alors directement accès aux fichiers de **« entre nous »**, et toutes les modifications seront sauvegardées automatiquement sur GitHub (ce qui déclenchera aussi le redéploiement sur Vercel s'il y est connecté).",
+      "status": "completed",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "41dad137-6134-4bc5-baa4-05ba3b9dbf94",
+      "created_at": "2026-12-10T17:30:53.016Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
