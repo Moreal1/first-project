@@ -52,6 +52,18 @@
       "created_at": "2026-12-10T17:25:12.413Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "8eb4d995-d099-4771-b8e0-0f4571ece31b",
+      "role": "user",
+      "content": "Cherche le ripo entre nous",
+      "status": "pending",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-10T17:29:23.675Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
