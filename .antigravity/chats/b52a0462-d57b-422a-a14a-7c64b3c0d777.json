@@ -64,6 +64,30 @@
       "created_at": "2026-12-10T17:29:23.675Z",
       "sender": "ios",
       "is_cancelled": false
+    },
+    {
+      "id": "a12d90b8-a441-4b79-82ec-81e040c264c9",
+      "role": "agent",
+      "content": "Je n'ai pas trouvé de dépôt **« entre nous »** accessible depuis ici :\n\n1. **Dans cet espace de travail** : le projet actuel est connecté uniquement à **`Moreal1/first-project`** et ne contient pas de code ni de fichier lié à *entre nous*.\n2. **Sur le compte GitHub `Moreal1`** : seuls deux dépôts **publics** sont visibles :\n   - `Moreal1/first-project`\n   - `Moreal1/Moreal1`\n\n### Pourquoi il n'apparaît pas ?\n- **Si c'est votre dépôt privé** (ou s'il appartient à un autre compte / une organisation GitHub), je n'ai pas les droits pour lister vos dépôts privés depuis cet environnement. Pour travailler dessus, il faut connecter ce dépôt directement depuis l'application (en créant un nouveau projet connecté au dépôt *entre nous*).\n- **Si c'est un dépôt public précis** (ex. `dorianbayart/entre-nous`, `Victoire243/Entre-Nous`, etc.), donnez-moi son **URL GitHub** ou le **nom du propriétaire** et je pourrai aller le consulter.",
+      "status": "completed",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "8eb4d995-d099-4771-b8e0-0f4571ece31b",
+      "created_at": "2026-12-10T17:30:31.671Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "41dad137-6134-4bc5-baa4-05ba3b9dbf94",
+      "role": "user",
+      "content": "Privé",
+      "status": "pending",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-10T17:30:40.501Z",
+      "sender": "ios",
+      "is_cancelled": false
     }
   ]
 }
