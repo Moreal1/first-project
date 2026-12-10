@@ -28,6 +28,30 @@
       "created_at": "2026-12-10T17:23:36.353Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "c47a1361-7b00-479a-9bc0-e0fe99c8c8b9",
+      "role": "user",
+      "content": "Comment je peux travailler sur un projet github déployer sur vercel",
+      "status": "pending",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-10T17:24:56.791Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "0b315966-61b6-4490-956a-363d9614dc37",
+      "role": "agent",
+      "content": "Voici comment travailler sur un projet GitHub déployé sur Vercel :\n\n### 1. Connecter GitHub dans cette app\n- Appuyez sur **l'icône GitHub en haut du chat** pour connecter un dépôt GitHub à ce projet (tout l'historique du projet y sera transféré).\n- Une fois connecté, les modifications que nous faisons ici seront synchronisées avec GitHub.\n\n### 2. Lier le dépôt à Vercel (si ce n'est pas encore fait)\n1. Allez sur [vercel.com](https://vercel.com) et connectez-vous avec votre compte GitHub.\n2. Cliquez sur **Add New → Project** et importez votre dépôt GitHub.\n3. Si votre projet utilise des clés API ou des secrets, ajoutez-les dans **Settings → Environment Variables** sur Vercel.\n4. Cliquez sur **Deploy**.\n\n### 3. Le cycle de travail au quotidien\nUne fois GitHub et Vercel reliés, le déploiement est automatique :\n- **Chaque modification poussée sur la branche principale (`main`)** déclenche automatiquement un nouveau build et met à jour le site en production sur Vercel.\n- **Sur une autre branche ou une Pull Request**, Vercel génère automatiquement une **URL de prévisualisation (Preview)** pour tester vos changements avant de les fusionner sur `main`.\n\nSouhaitez-vous que l'on commence à créer ou modifier le projet ici, ou avez-vous besoin d'aide avec une configuration Vercel précise (variables d'environnement, commande de build, erreur de déploiement) ?",
+      "status": "completed",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "c47a1361-7b00-479a-9bc0-e0fe99c8c8b9",
+      "created_at": "2026-12-10T17:25:12.413Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
