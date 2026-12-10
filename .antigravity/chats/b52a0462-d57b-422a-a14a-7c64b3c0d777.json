@@ -3,7 +3,7 @@
   "name": "Hi",
   "createdAt": "2026-12-07T20:24:49.129Z",
   "filename": "b52a0462-d57b-422a-a14a-7c64b3c0d777.json",
-  "geminiStarted": false,
+  "geminiStarted": true,
   "messages": [
     {
       "id": "0e723c81-013b-4de1-83f3-112cfed46bc1",
@@ -15,6 +15,18 @@
       "parent_message_id": null,
       "created_at": "2026-12-10T17:23:13.112Z",
       "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "55410b2f-4554-41d1-a206-39d8c14561ad",
+      "role": "agent",
+      "content": "It looks like you pasted a **Google OAuth authorization code**, but there isn't an active sign-in flow or project waiting for it in this chat (the workspace is currently empty).\n\nIf you were trying to sign in to a CLI tool or app, paste the code into the terminal or prompt that requested it (note that these codes expire quickly, so you may need to generate a fresh one).\n\nWhat are you trying to set up or connect? Let me know and I can help.",
+      "status": "completed",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "0e723c81-013b-4de1-83f3-112cfed46bc1",
+      "created_at": "2026-12-10T17:23:36.353Z",
+      "sender": "macOS",
       "is_cancelled": false
     }
   ]
